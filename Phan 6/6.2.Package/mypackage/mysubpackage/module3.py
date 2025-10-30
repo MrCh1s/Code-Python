@@ -1,0 +1,1 @@
+people = ["Huy", "Long", "Nam", "Duong"]
